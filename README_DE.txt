@@ -23,3 +23,9 @@ Die Kontaktangaben und vollständigen Impressumsdaten sind in der zugrunde
 liegenden Website noch Platzhalter und müssen ergänzt werden.
 
 Die Kinderbuch- und Ausmalbuchbereiche wurden aus dieser MENTYRIEL-Version entfernt.
+
+SEO-Hinweis (17.12.2026)
+-----------------------
+Alle HTML-Seiten enthalten jetzt einen Canonical-Link auf ihre bevorzugte
+HTTPS-Adresse unter https://mentyriel.de/. Die Startseite verwendet
+https://mentyriel.de/ als kanonische Adresse.
