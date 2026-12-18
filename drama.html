@@ -1,5 +1,4 @@
 <!doctype html>
-<!doctype html>
 <html lang="de">
 <head>
   <meta charset="utf-8">
@@ -77,10 +76,14 @@
       margin: 0 0 18px; color: var(--subtle); text-transform: uppercase;
       letter-spacing: .28em; font-size: .72rem;
     }
-    h1 {
-      margin: 0; font-family: Georgia, 'Times New Roman', serif;
-      font-size: clamp(3.1rem, 9vw, 6.4rem); line-height: 1.1;
-      letter-spacing: .15em; font-weight: 400;
+    .page-title {
+      margin: 0 0 18px;
+      color: var(--silver);
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: clamp(1.9rem, 3vw, 2.35rem);
+      line-height: 1.2;
+      letter-spacing: .035em;
+      font-weight: 400;
     }
     .hero-line { width: 66px; height: 1px; background: #9da4ae; margin: 27px auto 23px; }
     .hero-subtitle { margin: 0; font-family: Georgia, 'Times New Roman', serif; font-size: clamp(1.25rem, 3vw, 1.8rem); color: #e2e5e9; }
@@ -207,9 +210,9 @@
   </header>
   
   <main>
-    <section id="drama">
+    <section id="drama" aria-labelledby="page-title">
       <p class="section-kicker">Gefühl & Schicksal</p>
-      <h2>Drama</h2>
+      <h1 class="page-title" id="page-title">Drama</h1>
       <div class="simple-panel">
         <div class="coming-soon-badge">COMING SOON</div>
         <p>Neue Geschichten voller Gefühl und Schicksal sind in Vorbereitung.</p>
