@@ -5,10 +5,51 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Leserinteresse | MENTYRIEL</title>
 <style>
-:root{--bg:#090b10;--panel:#11151d;--line:#303744;--silver:#c4cbd5;--muted:#9ba5b3;--text:#eef1f5}
+:root{--bg:#090b10;--panel:#11151d;--line:#303744;--silver:#c4cbd5;--muted:#9ba5b3;--text:#eef1f5;--max:1160px}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 Arial,sans-serif}
-header{border-bottom:1px solid var(--line);padding:22px max(22px,calc((100% - 1080px)/2));display:flex;justify-content:space-between;gap:20px;align-items:center}
-.brand{color:var(--silver);letter-spacing:.22em;text-decoration:none;font-weight:bold}.back{color:var(--silver);text-decoration:none}
+    .site-header {
+      position: sticky; top: 0; z-index: 20;
+      background: rgba(9,10,13,.96); border-bottom: 1px solid var(--line);
+      backdrop-filter: blur(12px);
+    }
+    .header-inner {
+      max-width: var(--max); margin: 0 auto; padding: 0 28px;
+      min-height: 76px; display: flex; align-items: center;
+      justify-content: space-between; gap: 30px;
+    }
+    .wordmark {
+      text-decoration: none; font-family: Georgia, 'Times New Roman', serif;
+      font-size: 1.42rem; letter-spacing: .19em; font-weight: 500;
+      white-space: nowrap;
+    }
+    .desktop-nav { display: flex; align-items: center; justify-content: flex-end; gap: 6px 21px; flex-wrap: wrap; }
+    .desktop-nav a, .mobile-nav a {
+      color: var(--muted); text-decoration: none; font-size: .83rem;
+      transition: color .18s ease;
+    }
+    .desktop-nav a:hover, .desktop-nav a:focus-visible,
+    .mobile-nav a:hover, .mobile-nav a:focus-visible { color: #fff; }
+    .mobile-menu { display: none; position: relative; }
+    .mobile-menu summary {
+      list-style: none; cursor: pointer; border: 1px solid var(--line);
+      padding: 7px 12px; color: var(--silver); font-size: .86rem;
+    }
+    .mobile-menu summary::-webkit-details-marker { display: none; }
+    .mobile-nav {
+      position: absolute; right: 0; top: calc(100% + 12px); min-width: 235px;
+      display: grid; gap: 0; padding: 9px 16px;
+      background: #111318; border: 1px solid var(--line); box-shadow: 0 18px 45px rgba(0,0,0,.4);
+    }
+    .mobile-nav a { padding: 8px 0; border-bottom: 1px solid rgba(255,255,255,.07); }
+    .mobile-nav a:last-child { border-bottom: 0; }
+
+
+    @media (max-width: 900px) {
+      .desktop-nav { display: none; }
+      .mobile-menu { display: block; }
+      .header-inner { min-height: 68px; }
+    }
+
 main{max-width:1080px;margin:auto;padding:56px 22px 80px} .kicker{color:var(--silver);letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}
 h1{font-size:clamp(2.2rem,5vw,3.6rem);font-weight:400;margin:.2em 0} .intro{max-width:720px;color:var(--muted);margin-bottom:34px}
 .notice{border:1px solid #596271;background:#111720;padding:16px 18px;border-radius:10px;color:#d8dee7;margin:28px 0 42px}
@@ -22,11 +63,38 @@ section{margin:42px 0}h2{font-size:1.55rem;font-weight:400;color:var(--silver);b
 .bar{height:4px;background:#29313d;border-radius:9px;margin-top:12px;overflow:hidden}.fill{height:100%;width:0;background:#aeb7c4}
 .small{color:var(--muted);font-size:.82rem;margin:14px 0 0}
 footer{text-align:center;border-top:1px solid var(--line);padding:24px;color:var(--muted);font-size:.85rem}
-@media(max-width:560px){header{align-items:flex-start;flex-direction:column}main{padding-top:38px}}
+@media(max-width:560px){main{padding-top:38px}}
 </style>
 </head>
 <body>
-<header><a class="brand" href="index.html">MENTYRIEL</a><a class="back" href="index.html">← Zur Startseite</a></header>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="wordmark" href="index.html" aria-label="MENTYRIEL – Startseite">MENTYRIEL</a>
+    <nav class="desktop-nav" aria-label="Hauptnavigation">
+      <a href="index.html">Startseite</a>
+      <a href="romane.html">Romane</a>
+      <a href="thriller.html">Thriller</a>
+      <a href="mystery.html">Mystery</a>
+      <a href="drama.html">Drama</a>
+      <a href="ueber-mich.html">Über mich</a>
+      <a href="kontakt.html">Kontakt</a>
+      <a href="impressum.html">Impressum</a>
+    </nav>
+    <details class="mobile-menu">
+      <summary>Menü öffnen</summary>
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="index.html">Startseite</a>
+        <a href="romane.html">Romane</a>
+        <a href="thriller.html">Thriller</a>
+        <a href="mystery.html">Mystery</a>
+        <a href="drama.html">Drama</a>
+        <a href="ueber-mich.html">Über mich</a>
+        <a href="kontakt.html">Kontakt</a>
+        <a href="impressum.html">Impressum</a>
+      </nav>
+    </details>
+  </div>
+</header>
 <main>
 <p class="kicker">MENTYRIEL · Ein Blick auf das Leserinteresse</p>
 <h1>Leserinteresse</h1>
