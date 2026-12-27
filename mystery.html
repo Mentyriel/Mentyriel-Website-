@@ -161,6 +161,34 @@
       .book-copy { max-width: none; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
+  
+    /* Einheitliche Leseproben-Darstellung auf allen MENTYRIEL-Kategorieseiten */
+    .sample-box {
+      margin-top: 26px;
+      padding: 22px 22px 20px;
+      border: 1px solid #30353d;
+      background: #101216;
+    }
+    .sample-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+    .sample-button {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 44px; padding: 10px 17px;
+      border: 1px solid #aeb7c4; color: #f3f4f6;
+      text-decoration: none; text-transform: uppercase;
+      letter-spacing: .075em; font-size: .72rem;
+      transition: background .2s ease, color .2s ease, border-color .2s ease;
+    }
+    .sample-button.primary { background: #d7dbe2; color: #101216; }
+    .sample-button:hover, .sample-button:focus-visible {
+      background: #fff; color: #101216; border-color: #fff;
+    }
+    .sample-note {
+      margin: 12px 0 0 !important;
+      color: #b6bbc4 !important;
+      font-size: .83rem;
+      letter-spacing: 0;
+    }
+
   </style>
 
 <style>
@@ -256,13 +284,12 @@
 
           <p class="quote">Ein atmosphärischer Mystery-Roman über Identität, Erinnerung und die Grenzen dessen, was wir für Wirklichkeit halten.</p>
 
-          <div class="sample-box" aria-label="Kostenlose Leseprobe Dämmerhafen">
-            <p><strong>Kostenlose Leseprobe</strong><br>Neugierig auf Dämmerhafen? Lies den Prolog und die ersten beiden Kapitel – gestaltet im MENTYRIEL-Stil.</p>
+          <div class="sample-box" aria-label="Leseprobe">
             <div class="sample-actions">
-              <a class="sample-button primary" href="Daemmerhafen_Leseprobe_MENTYRIEL.pdf" target="_blank" rel="noopener noreferrer">Leseprobe ansehen</a>
+              <a class="sample-button primary" href="Daemmerhafen_Leseprobe_MENTYRIEL.pdf" target="_blank" rel="noopener noreferrer">Leseprobe</a>
               <a class="sample-button" href="Daemmerhafen_Leseprobe_MENTYRIEL.pdf" download>PDF herunterladen</a>
             </div>
-            <p class="sample-note">PDF · 6 × 9 Zoll · Prolog und Kapitel 1–2</p>
+            <p class="sample-note">PDF · 16 Seiten · kostenlose Leseprobe</p>
           </div>
           <p class="book-note">Weitere Informationen und die Möglichkeit zur Bestellung folgen, sobald die Veröffentlichung feststeht.</p>
         </div>

@@ -162,16 +162,34 @@
       .book-copy { max-width: none; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
-  
-    /* Einheitliche Leseproben-Box im MENTYRIEL-Stil */
-    .sample-box { margin-top: 26px; padding: 22px 22px 24px; border: 1px solid var(--line); background: linear-gradient(145deg, #15191f, #101216); }
-    .sample-box p { color: var(--muted); margin: 0 0 14px; }
+    /* Einheitliche Leseproben-Darstellung auf allen MENTYRIEL-Kategorieseiten */
+    .sample-box {
+      margin-top: 26px;
+      padding: 22px 22px 20px;
+      border: 1px solid #30353d;
+      background: #101216;
+    }
     .sample-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-    .sample-button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 17px; border: 1px solid #aeb7c4; color: var(--text); text-decoration: none; text-transform: uppercase; letter-spacing: .075em; font-size: .72rem; transition: background .2s ease, color .2s ease; }
+    .sample-button {
+      display: inline-flex; align-items: center; justify-content: center;
+      min-height: 44px; padding: 10px 17px;
+      border: 1px solid #aeb7c4; color: #f3f4f6;
+      text-decoration: none; text-transform: uppercase;
+      letter-spacing: .075em; font-size: .72rem;
+      transition: background .2s ease, color .2s ease, border-color .2s ease;
+    }
     .sample-button.primary { background: #d7dbe2; color: #101216; }
-    .sample-button:hover, .sample-button:focus-visible { background: #fff; color: #101216; border-color: #fff; }
-    .sample-note { margin-top: 12px !important; color: var(--subtle) !important; font-size: .83rem; }
-</style>
+    .sample-button:hover, .sample-button:focus-visible {
+      background: #fff; color: #101216; border-color: #fff;
+    }
+    .sample-note {
+      margin: 12px 0 0 !important;
+      color: #b6bbc4 !important;
+      font-size: .83rem;
+      letter-spacing: 0;
+    }
+
+  </style>
 </head>
 <body>
   <header class="site-header">
@@ -219,10 +237,9 @@
           <h2 id="nachtzeilen-title">NACHTZEILEN – Wenn die Realität zu laut wird</h2>
           <p>Eine Geschichte über unerwartete Begegnungen, Vertrauen und die besondere Nähe, die durch Worte entstehen kann.</p>
           <p>Mia und Jonas beginnen einen Weg, den keiner von beiden vorhersehen konnte. Doch nicht jede Frage ist beantwortet und nicht jedes Geheimnis gelüftet. Ihre Geschichte ist noch nicht vorbei.</p>
-          <div class="sample-box" aria-label="Kostenlose Leseprobe">
-            <p><strong>Kostenlose Leseprobe</strong><br>Lerne Mia und Jonas kennen und lies den Anfang ihrer Geschichte.</p>
+          <div class="sample-box" aria-label="Leseprobe">
             <div class="sample-actions">
-              <a class="sample-button primary" href="NACHTZEILEN_Leseprobe_MENTYRIEL.pdf" target="_blank" rel="noopener noreferrer">Leseprobe ansehen</a>
+              <a class="sample-button primary" href="NACHTZEILEN_Leseprobe_MENTYRIEL.pdf" target="_blank" rel="noopener noreferrer">Leseprobe</a>
               <a class="sample-button" href="NACHTZEILEN_Leseprobe_MENTYRIEL.pdf" download>PDF herunterladen</a>
             </div>
             <p class="sample-note">PDF · 17 Seiten · kostenlose Leseprobe</p>
