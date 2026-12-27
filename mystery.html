@@ -205,6 +205,8 @@
         color: #eef0f3 !important; font-family: Georgia, 'Times New Roman', serif;
         font-size: 1.22rem; line-height: 1.5; margin-bottom: 20px !important;
       }
+      .book-title-link { color: inherit; text-decoration: none; }
+      .book-title-link:hover, .book-title-link:focus-visible { text-decoration: underline; text-underline-offset: .18em; }
       .book-copy h2 {
         margin: 0 0 16px; color: var(--silver);
         font-family: Georgia, 'Times New Roman', serif; font-weight: 400;
@@ -222,6 +224,7 @@
 
     </style>
 
+  <link rel="stylesheet" href="mentyriel-common.css">
 </head>
 <body>
   <header class="site-header">
@@ -272,7 +275,7 @@
         <div class="book-copy">
           <div class="book-meta">MENTYRIEL · Mystery-Roman · Band 1</div>
           <span class="book-status">Jetzt erhältlich</span>
-          <h2 id="daemmerhafen-title">DÄMMERHAFEN</h2>
+          <h2 id="daemmerhafen-title"><a class="book-title-link" href="https://www.amazon.de/dp/B0HX1PHHWR?th=1" target="_blank" rel="noopener noreferrer">DÄMMERHAFEN</a></h2>
           <p class="book-lead">Ein Anruf. Ein verlassenes Haus. Eine Erinnerung, die nicht nur einer Person gehört.</p>
 
           <p>Als Mara nach Dämmerhafen zurückkehrt, ahnt sie nicht, dass sie damit eine Vergangenheit berührt, die längst hätte vergessen sein sollen.</p>
@@ -298,10 +301,6 @@
             </div>
             <p class="sample-note">PDF · 16 Seiten · kostenlose Leseprobe</p>
           </div>
-          <a class="button amazon-button"
-             href="https://www.amazon.de/dp/B0HX1PHHWR?th=1"
-             target="_blank" rel="noopener noreferrer"
-             aria-label="DÄMMERHAFEN bei Amazon ansehen">Bei Amazon ansehen</a>
         </div>
       </article>
     </section>
