@@ -10,3 +10,7 @@ https://www.amazon.de/dp/B0HX1PHHWR?th=1
 
 Die übrige Website und die einheitlichen Leseproben-Dateien wurden beibehalten.
 Die konfigurierte Web-Domain in CNAME lautet: mentyriel.de
+
+Zusätzliche Verknüpfung auf der Seite thriller.html:
+- NACHTLEITUNG: Cover, Buchtitel und Button „Bei Amazon ansehen“ führen zur öffentlichen Amazon-Produktseite.
+- Amazon-Produktlink: https://www.amazon.de/dp/B0HTDVDFKV
