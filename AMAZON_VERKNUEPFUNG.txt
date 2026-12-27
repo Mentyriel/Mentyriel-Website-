@@ -1,0 +1,12 @@
+MENTYRIEL – Website-Aktualisierung
+
+Auf der Seite mystery.html ist DÄMMERHAFEN mit der vom Nutzer bereitgestellten Amazon-Produktseite verknüpft.
+- Das Cover ist anklickbar.
+- Der Button „Bei Amazon ansehen“ öffnet dieselbe Produktseite in einem neuen Tab.
+- Der Status wurde auf „Jetzt erhältlich“ geändert und der alte Hinweis „In Vorbereitung“ entfernt.
+
+Amazon-Produktlink:
+https://www.amazon.de/dp/B0HX1PHHWR?th=1
+
+Die übrige Website und die einheitlichen Leseproben-Dateien wurden beibehalten.
+Die konfigurierte Web-Domain in CNAME lautet: mentyriel.de
