@@ -30,6 +30,10 @@ h2{font-size:1.55rem;font-weight:400;color:var(--silver);border-bottom:1px solid
 .grid{display:grid;grid-template-columns:1fr;gap:16px}
 .book{display:grid;grid-template-columns:116px minmax(0,1fr);align-items:center;gap:22px;background:linear-gradient(145deg,#151a23,#0e1118);border:1px solid var(--line);border-radius:12px;padding:18px}
 .cover{display:block;width:100%;height:160px;object-fit:contain;object-position:center;background:#080a0f;border:1px solid #303744;border-radius:4px}
+.cover-placeholder{display:flex;width:100%;height:160px;align-items:center;justify-content:center;text-align:center;padding:8px;background:linear-gradient(160deg,#171c25,#080a0f);border:1px solid #596271;border-radius:4px;color:var(--silver);font: .72rem/1.5 Georgia,serif;letter-spacing:.12em}
+.book-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.book-link{display:inline-block;padding:8px 13px;border:1px solid #8e98a8;border-radius:6px;color:#e7ebf1;text-decoration:none;font-size:.84rem;transition:background .2s ease,color .2s ease}
+.book-link:hover{background:#c4cbd5;color:#090b10}
 .book-content{min-width:0}
 .book h3{font-size:1.15rem;font-weight:500;margin:0 0 16px}
 .metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -61,8 +65,12 @@ footer{text-align:center;border-top:1px solid var(--line);padding:24px;color:var
 <p class="intro">Welche Geschichten wecken Neugier? Hier werden Leseproben-Klicks und veröffentlichte Buchverkäufe getrennt dargestellt.</p>
 <div class="notice"><strong>Arbeitsstand:</strong> Die Statistikseite ist vorbereitet, aber noch nicht mit einem dauerhaften Zähler verbunden. Die angezeigten Striche sind keine gemessenen Besucherzahlen. KDP-Verkäufe werden erst nach Auswertung echter Verkaufsberichte eingetragen.</div>
 
-<section><h2>Romane</h2><div class="grid">
-<article class="book"><img class="cover" src="nachtzeilen-cover.jpg" alt="Cover von NACHTZEILEN"><div class="book-content"><h3>NACHTZEILEN – Wenn die Realität zu laut wird</h3><div class="metrics"><div class="metric"><span class="label">Leseproben-Klicks</span><span class="value">—</span></div><div class="metric"><span class="label">KDP-Verkäufe</span><span class="value">—</span></div></div><p class="small">Noch keine Messdaten vorhanden.</p></div></article>
+<section id="romane"><h2>Romane</h2><div class="grid">
+<article class="book"><img class="cover" src="nachtzeilen-cover.jpg" alt="Cover von NACHTZEILEN"><div class="book-content"><h3>NACHTZEILEN – Wenn die Realität zu laut wird</h3><div class="metrics"><div class="metric"><span class="label">Leseproben-Klicks</span><span class="value">—</span></div><div class="metric"><span class="label">KDP-Verkäufe</span><span class="value">—</span></div></div><p class="small">Noch keine Messdaten vorhanden.</p><div class="book-links">
+<a class="book-link" href="NACHTZEILEN_Leseprobe_MENTYRIEL.pdf" target="_blank" rel="noopener noreferrer">Leseprobe</a>
+<a class="book-link" href="https://www.amazon.de/dp/B0HT71NNTS" target="_blank" rel="noopener noreferrer">Buchseite bei Amazon</a>
+</div></div></article>
+<article class="book"><div class="cover-placeholder" role="img" aria-label="Cover von NACHTZEILEN – Band 2 folgt">NACHTZEILEN<br>BAND 2<br>COVER FOLGT</div><div class="book-content"><h3>NACHTZEILEN – Band 2</h3><div class="metrics"><div class="metric"><span class="label">Leseproben-Klicks</span><span class="value">—</span></div><div class="metric"><span class="label">KDP-Verkäufe</span><span class="value">—</span></div></div><p class="small">Noch keine Messdaten vorhanden.</p><div class="book-links"><a class="book-link" href="https://www.amazon.de/dp/B0HXYZ47HM?th=1" target="_blank" rel="noopener noreferrer">Buchseite bei Amazon</a></div></div></article>
 </div></section>
 
 <section><h2>Thriller</h2><div class="grid">
@@ -70,7 +78,19 @@ footer{text-align:center;border-top:1px solid var(--line);padding:24px;color:var
 <article class="book"><img class="cover" src="der-zweite-schatten-cover.jpg" alt="Cover von DER ZWEITE SCHATTEN"><div class="book-content"><h3>DER ZWEITE SCHATTEN</h3><div class="metrics"><div class="metric"><span class="label">Leseproben-Klicks</span><span class="value">—</span></div><div class="metric"><span class="label">KDP-Verkäufe</span><span class="value">—</span></div></div><p class="small">Noch keine Messdaten vorhanden.</p></div></article>
 </div></section>
 
-<section><h2>Mystery</h2><p class="intro">COMING SOON – Noch keine Bücher eingetragen.</p></section>
+<section id="mystery"><h2>Mystery</h2><div class="grid">
+<article class="book">
+<img class="cover" src="daemmerhafen-cover.webp" alt="Cover von DÄMMERHAFEN" loading="lazy">
+<div class="book-content">
+<h3>DÄMMERHAFEN – Eine Erinnerung. Zwei Wahrheiten.</h3>
+<p class="small">Ein atmosphärischer Mystery-Roman über Identität, Erinnerung und die Frage, wem eine gemeinsame Vergangenheit gehört.</p>
+<div class="metrics"><div class="metric"><span class="label">Leseproben-Klicks</span><span class="value">—</span></div><div class="metric"><span class="label">KDP-Verkäufe</span><span class="value">—</span></div></div>
+<p class="small">Noch keine Messdaten vorhanden.</p>
+<div class="book-links">
+<a class="book-link" href="Daemmerhafen_Leseprobe_MENTYRIEL.pdf" target="_blank" rel="noopener noreferrer">Leseprobe</a>
+<a class="book-link" href="https://www.amazon.de/dp/B0HX1PHHWR?th=1" target="_blank" rel="noopener noreferrer">Buchseite bei Amazon</a>
+</div></div></article>
+</div></section>
 
 <section><h2>Drama</h2><div class="grid">
 <article class="book"><img class="cover" src="wenn-die-stille-bleibt-cover.jpg" alt="Cover von WENN DIE STILLE BLEIBT"><div class="book-content"><h3>WENN DIE STILLE BLEIBT</h3><div class="metrics"><div class="metric"><span class="label">Leseproben-Klicks</span><span class="value">—</span></div><div class="metric"><span class="label">KDP-Verkäufe</span><span class="value">—</span></div></div><p class="small">Noch keine Messdaten vorhanden.</p></div></article>
