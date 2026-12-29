@@ -388,3 +388,25 @@ body > footer {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; }
 }
+
+/* Dezenter Social-Media-Link im bestehenden Footer */
+.footer-social {
+  display: flex;
+  justify-content: center;
+  margin: 14px auto 0;
+}
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--muted);
+  text-decoration: none;
+  transition: color .18s ease;
+}
+.footer-social a:hover,
+.footer-social a:focus-visible { color: var(--silver); }
+.footer-social-icon {
+  width: 21px;
+  height: 21px;
+  flex: 0 0 21px;
+}
