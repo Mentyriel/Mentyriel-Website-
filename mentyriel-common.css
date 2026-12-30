@@ -410,3 +410,72 @@ body > footer {
   height: 21px;
   flex: 0 0 21px;
 }
+
+
+/* MENTYRIEL Social Media: Footer-Einträge untereinander */
+.footer-social {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: 14px auto 0;
+}
+.footer-social a,
+.footer-social-pending {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  color: var(--muted);
+  text-decoration: none;
+  line-height: 1.4;
+}
+.footer-social a:hover,
+.footer-social a:focus-visible { color: var(--silver); }
+.footer-social-icon { width: 21px; height: 21px; flex: 0 0 21px; }
+.footer-social-icon.facebook-icon { color: #1877F2; }
+.footer-social-icon.instagram-icon { color: var(--silver); }
+.footer-social-pending { opacity: .78; cursor: default; }
+.footer-social-pending .coming-soon {
+  margin-left: 2px;
+  padding: 1px 6px;
+  border: 1px solid var(--line);
+  color: var(--subtle);
+  font-size: .68rem;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+/* Kleine Statistik-Icons direkt neben dem großen Leserinteresse-Button */
+.hero-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 28px;
+}
+.hero-actions .button { margin-top: 0; }
+.hero-social-shortcuts { display: inline-flex; align-items: center; gap: 9px; }
+.hero-social-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  border: 1px solid var(--line);
+  background: rgba(20,23,28,.76);
+  color: var(--silver);
+  text-decoration: none;
+  transition: border-color .18s ease, background .18s ease, transform .18s ease;
+}
+.hero-social-icon svg { width: 20px; height: 20px; }
+.hero-social-icon.facebook-shortcut { color: #1877F2; }
+.hero-social-icon.instagram-shortcut { color: var(--silver); }
+.hero-social-icon:hover,
+.hero-social-icon:focus-visible { border-color: #9da4ae; background: #191d23; transform: translateY(-1px); }
+@media (max-width: 520px) {
+  .hero-actions { gap: 10px; }
+  .hero-actions .button { padding-left: 16px; padding-right: 16px; }
+  .hero-social-icon { width: 41px; height: 41px; }
+}
