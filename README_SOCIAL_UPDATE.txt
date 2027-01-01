@@ -1,12 +1,13 @@
-MENTYRIEL – Social-Media-Erweiterung (Vorschau)
+MENTYRIEL – Social-Media-Erweiterung (aktualisiert am 01.01.2027)
 
 Enthaltene Änderungen:
-- Startseite: zwei kleine Statistik-Icons direkt neben dem großen Button „Leserinteresse“.
-- facebook-statistiken.html: eigenständige Facebook-Statistikseite mit leeren Feldern für echte Messwerte.
-- instagram-statistiken.html: vorbereitete Instagram-Statistikseite; noch ohne Live-Daten und ohne Profil-Link.
-- Footer der Website-Seiten: Facebook und Instagram untereinander. Facebook führt auf die bekannte MENTYRIEL-Seite.
-- Instagram wird im Footer vorläufig als „demnächst“ angezeigt, bis das Profil eingerichtet und seine echte URL bekannt ist.
-- Die bestehende Leserinteresse-Seite mit ihren Buchstatistiken bleibt inhaltlich unverändert; neben der Überschrift sind kleine Links zu den Facebook- und Instagram-Statistikseiten ergänzt.
-- romane.html basiert auf der am 30.12.2026 aktualisierten Datei mit dem Amazon-Link für NACHTZEILEN Band 2.
+- Startseite: Facebook- und Instagram-Statistik-Icons stehen direkt neben dem Button „Leserinteresse“.
+- Das Instagram-Icon verwendet jetzt den mehrfarbigen Instagram-Farbverlauf.
+- Der Footer der HTML-Seiten enthält einen aktiven Link „Folge MENTYRIEL auf Instagram“ zum Profil https://www.instagram.com/mentyriel.autor/.
+- Der Hinweis „demnächst“ wurde entfernt.
+- Der Facebook-Link und die bestehende Websitegestaltung bleiben unverändert.
+- Die Statistikseite instagram-statistiken.html bleibt eine separate vorbereitete Statistikseite; der Footer-Link führt direkt zum Instagram-Profil.
 
-Wichtig: Diese ZIP ist eine Vorschau-/Uploadfassung. Die Live-Website wird durch diese Dateierstellung nicht automatisch geändert.
+Veröffentlichung:
+Die aktualisierten Dateien aus diesem ZIP in das GitHub-Repository im Hauptverzeichnis übernehmen.
+Die Live-Website wird durch die lokale ZIP-Datei nicht automatisch geändert.

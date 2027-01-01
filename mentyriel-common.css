@@ -435,17 +435,7 @@ body > footer {
 .footer-social a:focus-visible { color: var(--silver); }
 .footer-social-icon { width: 21px; height: 21px; flex: 0 0 21px; }
 .footer-social-icon.facebook-icon { color: #1877F2; }
-.footer-social-icon.instagram-icon { color: var(--silver); }
-.footer-social-pending { opacity: .78; cursor: default; }
-.footer-social-pending .coming-soon {
-  margin-left: 2px;
-  padding: 1px 6px;
-  border: 1px solid var(--line);
-  color: var(--subtle);
-  font-size: .68rem;
-  letter-spacing: .04em;
-  text-transform: uppercase;
-}
+.footer-social-icon.instagram-icon { color: #d62976; }
 
 /* Kleine Statistik-Icons direkt neben dem großen Leserinteresse-Button */
 .hero-actions {
@@ -471,7 +461,7 @@ body > footer {
 }
 .hero-social-icon svg { width: 20px; height: 20px; }
 .hero-social-icon.facebook-shortcut { color: #1877F2; }
-.hero-social-icon.instagram-shortcut { color: var(--silver); }
+.hero-social-icon.instagram-shortcut { color: #d62976; }
 .hero-social-icon:hover,
 .hero-social-icon:focus-visible { border-color: #9da4ae; background: #191d23; transform: translateY(-1px); }
 @media (max-width: 520px) {
