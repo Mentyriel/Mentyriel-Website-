@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#090a0d">
   <meta name="description" content="MENTYRIEL – Geschichten voller Emotionen, Geheimnisse, Fantasie und Spannung.">
-  <title>Startseite – MENTYRIEL</title>
+  <title>Startseite – MENTYRIEL (Vorschau)</title>
   <link rel="canonical" href="https://mentyriel.de/">
   <style>
     :root {
@@ -169,7 +169,19 @@
     .hero-social-icon:hover,.hero-social-icon:focus-visible{border-color:#9da4ae;background:#191d23;transform:translateY(-1px)}
     @media(max-width:520px){.hero-actions{gap:10px}.hero-actions .button{padding-left:16px;padding-right:16px}.hero-social-icon{width:41px;height:41px}}
 
-  </style>
+  
+    .reader-preview { padding-top: 62px; padding-bottom: 62px; }
+    .reader-preview-inner { display:grid; grid-template-columns:1.05fr .95fr; gap:42px; align-items:center; padding:clamp(24px,4vw,42px); background:linear-gradient(145deg,#171b22,#101318); border:1px solid var(--line); }
+    .reader-preview-copy h2 { margin-bottom:13px; }
+    .reader-preview-copy p { max-width:620px; color:var(--muted); margin:0; }
+    .reader-preview-categories { display:grid; gap:0; border-top:1px solid var(--line); }
+    .reader-preview-item { display:flex; align-items:center; gap:17px; padding:15px 0; border-bottom:1px solid var(--line); }
+    .reader-preview-number { color:#87909d; font: .78rem Georgia,serif; letter-spacing:.12em; }
+    .reader-preview-item strong,.reader-preview-item small { display:block; }
+    .reader-preview-item strong { color:var(--text); font-weight:500; }
+    .reader-preview-item small { color:var(--subtle); font-size:.8rem; margin-top:2px; }
+    @media(max-width:700px){.reader-preview-inner{grid-template-columns:1fr;gap:28px}.reader-preview{padding-top:46px;padding-bottom:46px}}
+</style>
   <link rel="stylesheet" href="mentyriel-common.css">
 
 <style id="mentyriel-social-footer-style">
@@ -219,7 +231,7 @@
       <p class="hero-subtitle">Tritt ein in eine Welt voller Geheimnisse.</p>
       <p class="hero-copy">Geschichten voller Emotionen, Geheimnisse, Spannung und menschlicher Schicksale – zum Eintauchen, Mitfühlen und Weiterlesen.</p>
       <div class="hero-actions">
-        <a class="button" href="leserinteresse.html">Leserinteresse</a>
+        <a class="button" href="leserinteresse_vorschau.html">Leserinteresse</a>
         <div class="hero-social-shortcuts" aria-label="Social-Media-Statistiken">
           <a class="hero-social-icon facebook-shortcut" href="facebook-statistiken.html" title="Facebook-Statistiken ansehen" aria-label="Facebook-Statistiken ansehen">
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.35 21v-8h2.7l.4-3.1h-3.1V7.92c0-.9.26-1.52 1.57-1.52h1.67V3.63c-.29-.04-1.31-.13-2.48-.13-2.46 0-4.14 1.5-4.14 4.26V9.9H7.2V13h2.77v8h3.38z"/></svg>
@@ -246,7 +258,23 @@
         <a class="category-card" href="mystery.html"><h3>Mystery</h3><p>Rätselhafte Ereignisse, verborgene Wahrheiten und Geheimnisse.</p></a>
         <a class="category-card" href="drama.html"><h3>Drama</h3><p>Intensive Gefühle, Schicksale und Entscheidungen, die ein Leben verändern.</p></a>
       </div>
+
     </section>
+      <section class="reader-preview" aria-labelledby="reader-preview-title">
+        <p class="section-kicker">Ein Blick auf die Entwicklung</p>
+        <div class="reader-preview-inner">
+          <div class="reader-preview-copy">
+            <h2 id="reader-preview-title">Leserinteresse</h2>
+            <p>Wie werden unsere Geschichten entdeckt? Die Übersicht bündelt die Resonanz auf Facebook und Instagram, das Interesse auf der Website und die Entwicklung unserer Bücher.</p>
+            <a class="button" href="leserinteresse_vorschau.html">Zur Übersicht</a>
+          </div>
+          <div class="reader-preview-categories" aria-label="Inhalte der Leserinteresse-Übersicht">
+            <div class="reader-preview-item"><span class="reader-preview-number">01</span><span><strong>Social Media</strong><small>Facebook &amp; Instagram</small></span></div>
+            <div class="reader-preview-item"><span class="reader-preview-number">02</span><span><strong>Website &amp; Leseproben</strong><small>Besuche und Buchinteresse</small></span></div>
+            <div class="reader-preview-item"><span class="reader-preview-number">03</span><span><strong>Bücher &amp; Verkäufe</strong><small>Nachvollziehbare KDP-Zahlen</small></span></div>
+          </div>
+        </div>
+      </section>
   </main>
   <footer class="site-footer">
     <div>by Mentyriel</div>
