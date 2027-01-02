@@ -1,0 +1,123 @@
+{
+  "schema_version": 1,
+  "site": "MENTYRIEL",
+  "updated_at": "2027-01-02",
+  "source": {
+    "file": "MENTYRIEL_Facebook_Statistik_Import.csv",
+    "report_filename_period": {
+      "from": "2026-12-05",
+      "to": "2027-01-01"
+    },
+    "metric_basis": "Laufzeitwerte je Beitrag; der Dateiname bezeichnet den Exportzeitraum, nicht zwingend den Zeitraum der einzelnen Kennzahlen.",
+    "rows": 9,
+    "note": "Facebook-Export: Gesamtwerte summieren alle 9 Zeilen einschließlich Markenbeitrag und Profilaktualisierungen. Betrachter je Beitrag werden addiert und sind keine plattformweit eindeutigen Personen."
+  },
+  "facebook": {
+    "status": "imported",
+    "post_views": 113,
+    "viewers_per_post_sum": 14,
+    "interactions": 5,
+    "reactions": 0,
+    "comments": 5,
+    "shares": 0,
+    "clicks": 5,
+    "export_rows": 9,
+    "book_post_views_total": 68,
+    "per_book": {
+      "wenn_die_stille_bleibt": {
+        "facebook_post_views": 13,
+        "facebook_viewers_per_post_sum": 2,
+        "facebook_interactions": 1,
+        "facebook_comments": 1,
+        "facebook_clicks": 1,
+        "source_rows": 1
+      },
+      "daemmerhafen": {
+        "facebook_post_views": 14,
+        "facebook_viewers_per_post_sum": 2,
+        "facebook_interactions": 1,
+        "facebook_comments": 1,
+        "facebook_clicks": 1,
+        "source_rows": 1
+      },
+      "der_zweite_schatten": {
+        "facebook_post_views": 11,
+        "facebook_viewers_per_post_sum": 2,
+        "facebook_interactions": 1,
+        "facebook_comments": 1,
+        "facebook_clicks": 1,
+        "source_rows": 1
+      },
+      "nachtleitung": {
+        "facebook_post_views": 9,
+        "facebook_viewers_per_post_sum": 2,
+        "facebook_interactions": 1,
+        "facebook_comments": 1,
+        "facebook_clicks": 1,
+        "source_rows": 1
+      },
+      "nachtzeilen_band2": {
+        "facebook_post_views": 9,
+        "facebook_viewers_per_post_sum": 1,
+        "facebook_interactions": 1,
+        "facebook_comments": 1,
+        "facebook_clicks": 1,
+        "source_rows": 1
+      },
+      "nachtzeilen_band1": {
+        "facebook_post_views": 12,
+        "facebook_viewers_per_post_sum": 1,
+        "facebook_interactions": 0,
+        "facebook_comments": 0,
+        "facebook_clicks": 0,
+        "source_rows": 1
+      }
+    }
+  },
+  "instagram": {
+    "status": "pending_export",
+    "post_views": null,
+    "reach": null,
+    "interactions": null
+  },
+  "website": {
+    "provider": "GoatCounter",
+    "status": "tracking_enabled_on_reader_page_after_deploy",
+    "public_total_counter": "requires_GoatCounter_setting"
+  },
+  "books": {
+    "nachtzeilen_band1": {
+      "title": "NACHTZEILEN – Wenn die Realität zu laut wird",
+      "facebook_post_views": 12
+    },
+    "nachtzeilen_band2": {
+      "title": "NACHTZEILEN – Band 2",
+      "facebook_post_views": 9
+    },
+    "nachtleitung": {
+      "title": "NACHTLEITUNG",
+      "facebook_post_views": 9
+    },
+    "der_zweite_schatten": {
+      "title": "DER ZWEITE SCHATTEN",
+      "facebook_post_views": 11
+    },
+    "daemmerhafen": {
+      "title": "DÄMMERHAFEN – Eine Erinnerung. Zwei Wahrheiten.",
+      "facebook_post_views": 14
+    },
+    "wenn_die_stille_bleibt": {
+      "title": "WENN DIE STILLE BLEIBT",
+      "facebook_post_views": 13
+    }
+  },
+  "website_events": {
+    "leseprobe_nachtzeilen_band1": "tracking_starts_after_deployment",
+    "amazon_nachtzeilen_band1": "tracking_starts_after_deployment",
+    "leseprobe_daemmerhafen": "tracking_starts_after_deployment",
+    "amazon_daemmerhafen": "tracking_starts_after_deployment"
+  },
+  "kdp": {
+    "status": "pending_report"
+  }
+}
